@@ -37,6 +37,12 @@ But now that I have gazed upon these new depths of hell, let me tell you about t
 
 > [!TIP] Recommended soundtrack for reading: [electronic music to put on loop during a 96 hour crunch](https://youtu.be/fdixQDPA2h0?si=RAKHUwSBOi8KBkkP)
 
+
+> [!success] Update
+> [Preliminary testing performed on the Tiny Tapeout 3-port version of the switch by Sylvain "tnt" Munaut](https://www.tinytapeout.com/chips/ttgf26b/tt_um_coffeepot) indicates that the switch *might* work.  This is quite promising for the full chip version, maybe an A0? 🤞
+
+
+
 ## Will the fab talk to me?
 
 No … no they won’t ...
