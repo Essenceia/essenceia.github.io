@@ -29,13 +29,19 @@ section > .max-w-fit {
 </style> 
 
 {{< gallery >}}
+{{< figure 
+	src="expresso_raw_die0.jpg"
+	caption="Raw dies of the Expresso networking chips in cut tape, made with wafer.space." 
+>}}
 {{< figure
 	src="expresso_cob4.jpg"
 	caption="Manifactured and packaged picture of the Expresso networking chips, made with wafer.space." 
+	figureClass="grid-w100 xl:grid-w50"
 >}}
 {{< figure
 	src="expresso_switch_dieshot_on_waffer.png"
 	caption="Die shot of my Expresso chip featuring the 4-port 100Mbps Ethernet switch and the 100Mbps network connected broadcasting beacon." 
+	figureClass="grid-w100 xl:grid-w50"
 >}}
 {{< figure
 	src="ws_run2_waffer_1.webp"
